@@ -1,81 +1,246 @@
-# DharmaSetu
+# ⚖️ DharmaSetu – AI-Powered Legal Assistance Platform
 
-DharmaSetu is an AI-powered legal-tech platform designed to bridge the gap between legal systems and citizens. It provides tools to make legal knowledge accessible, transparent, and actionable for everyone.
+<p align="center">
+  **Bridging the Gap Between Law and Citizens Through Artificial Intelligence**
+</p>
 
-## Features
+<p align="center">
+  An AI-powered legal-tech platform designed to make legal knowledge accessible, understandable, and actionable for everyone.
+</p>
 
-- **Legal Answer Assistant**: An AI chatbot that explains legal rights, civic duties, and government procedures in plain language.
-- **Legal Language Simplifier**: Summarizes dense legal documents into easy-to-understand text.
-- **Community Hub**: A platform for raising grievances, creating petitions, and tracking local issues.
-- **Case Predictor and Resolution Tool**: Suggests probable outcomes and solutions based on historical data.
-- **Contract Review and Compliance Checker**: Analyzes contracts for risks, missing clauses, and regulatory mismatches.
-- **Multilingual Support**: Regional language support for better accessibility.
+---
 
-## Tech Stack
+## 📌 Overview
 
-- **Frontend**: React, Next.js, TailwindCSS
-- **Backend**: Python, FastAPI
-- **AI Models**: Llama GPT-based models
-- **Other Tools**: Radix UI, Lucide Icons
+Understanding legal rights, government procedures, and legal documentation can be challenging for ordinary citizens due to complex terminology and limited access to legal assistance.
 
-## Installation
+**DharmaSetu** aims to bridge this gap by leveraging Artificial Intelligence and modern web technologies to simplify legal information and improve access to justice.
+
+The platform brings together AI-powered legal assistance, document simplification, and civic engagement tools into a unified digital experience.
+
+Our goal is to make legal knowledge more accessible, promote awareness of constitutional rights, and empower citizens to make informed decisions.
+
+## ✨ Key Features
+
+### 🤖 1. Legal Answer Assistant
+- AI-powered conversational assistant for legal queries.
+- Explains legal rights, civic duties, and government procedures.
+- Presents complex legal concepts in simple, understandable language.
+
+### 📄 2. Legal Language Simplifier
+- Simplifies complex legal terminology and documentation.
+- Converts lengthy legal content into easy-to-understand summaries.
+- Helps users understand important legal clauses and provisions.
+
+### 🏛️ 3. Community Hub
+- Provides a platform for citizens to raise grievances.
+- Supports community petitions and local issue reporting.
+- Encourages citizen participation and civic engagement.
+
+### ⚖️ 4. Case Prediction and Resolution
+- Aims to analyze legal case information and historical patterns.
+- Provides insights into possible case outcomes.
+- Suggests potential resolution approaches.
+
+### 📑 5. Contract Review and Compliance Checker
+- Designed to analyze legal agreements and contracts.
+- Identifies potentially risky or missing clauses.
+- Helps users understand contractual obligations and compliance concerns.
+
+### 🌐 6. Multilingual Accessibility
+- Designed to make legal information accessible across language barriers.
+- Supports regional-language accessibility.
+- Helps users interact with legal information in a more familiar language.
+
+---
+
+## 🛠️ Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Frontend Framework | Next.js 15 |
+| UI Library | React 19 |
+| Programming Language | TypeScript |
+| Styling | Tailwind CSS |
+| UI Components | Radix UI |
+| Icons | Lucide React |
+| Backend | Python, FastAPI |
+| AI Integration | LLM-based AI models |
+
+### Frontend Highlights
+
+- **Next.js:** Modern React framework for building the application.
+- **TypeScript:** Type-safe and maintainable frontend development.
+- **Tailwind CSS:** Utility-first styling for responsive interfaces.
+- **Radix UI:** Accessible and reusable UI primitives.
+- **Lucide React:** Consistent iconography.
+
+---
+
+## 📂 Project Structure
+
+```text
+Dharmasetu/
+│
+├── frontend/              # Next.js frontend application
+│
+├── backend/               # Backend services and API
+│
+├── .gitignore
+│
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Follow these instructions to set up the project locally.
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
-- Python (v3.9 or higher)
-- pnpm (preferred package manager)
+Make sure you have the following installed:
 
-### Steps
+- [Node.js](https://nodejs.org/) (18 or higher)
+- npm
+- Python (3.9 or higher)
+- Git
 
-1. Clone the repository:
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Manikanta6205/Dharmasetu.git
+
+cd Dharmasetu
+```
+
+### 2. Set Up the Frontend
+
+Navigate to the frontend directory:
+
+```bash
+cd frontend
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The frontend should be available at:
+
+```text
+http://localhost:3000
+```
+
+### 3. Set Up the Backend
+
+Navigate to the backend directory in a separate terminal:
+
+```bash
+cd backend
+```
+
+Create and activate a Python virtual environment:
+
+**Windows:**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+Install the backend dependencies using the project's dependency manifest and follow the backend-specific configuration and startup instructions.
+
+> Backend dependency and startup commands should be added here once the backend entry point and dependency file are confirmed.
+
+---
+
+## 🎯 Project Objectives
+
+DharmaSetu is built around the following objectives:
+
+- **Legal Awareness:** Improve public understanding of legal rights and responsibilities.
+- **Accessibility:** Make legal knowledge easier to access and understand.
+- **Transparency:** Help citizens navigate legal information and government procedures.
+- **Citizen Empowerment:** Encourage informed participation in civic matters.
+- **Technology for Social Good:** Use AI to address real-world accessibility challenges.
+
+---
+
+## 🔮 Future Scope
+
+Potential areas for further development include:
+
+- Expanding support for Indian regional languages.
+- Improving AI-generated responses with reliable legal document retrieval.
+- Integrating additional Indian legal resources and constitutional documents.
+- Enhancing document analysis and contract review capabilities.
+- Expanding community-driven grievance tracking.
+- Improving the accuracy and explainability of AI-assisted legal insights.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome!
+
+To contribute:
+
+1. Fork this repository.
+2. Create a new branch:
+
    ```bash
-   git clone https://github.com/your-username/DharmaSetu.git
-   cd DharmaSetu
+   git checkout -b feature/your-feature-name
    ```
 
-2. Install frontend dependencies:
+3. Make your changes.
+4. Commit your changes:
+
    ```bash
-   cd frontend
-   pnpm install
+   git commit -m "Add: your feature description"
    ```
 
-3. Install backend dependencies:
+5. Push your branch:
+
    ```bash
-   cd ../backend
-   pip install -r requirements.txt
+   git push origin feature/your-feature-name
    ```
 
-4. Set up environment variables:
-   - Create `.env` files in both `frontend` and `backend` directories.
-   - Refer to `.env.example` for required variables.
+6. Open a Pull Request.
 
-5. Start the development servers:
-   - Frontend:
-     ```bash
-     cd frontend
-     pnpm dev
-     ```
-   - Backend:
-     ```bash
-     cd ../backend
-     uvicorn main:app --reload
-     ```
+---
 
-6. Access the application:
-   - Frontend: `http://localhost:3000`
-   - Backend API: `http://localhost:8000`
+## ⚠️ Disclaimer
 
-## Contribution Guidelines
+DharmaSetu is intended for legal awareness and informational purposes. AI-generated responses are not a substitute for professional legal advice, consultation with qualified lawyers, or official legal interpretation.
 
-We welcome contributions to DharmaSetu! Here's how you can help:
+Users should verify important legal information through authoritative sources before making legal decisions.
 
-1. Fork the repository and create a new branch for your feature or bug fix.
-2. Make your changes and ensure they are well-documented.
-3. Run tests to verify your changes.
-4. Submit a pull request with a detailed description of your changes.
+---
 
-### Code Style
+## 👨‍💻 Author
 
-- Follow the ESLint and Prettier configurations for the frontend.
-- Use PEP 8 guidelines for Python code in the backend.
+**Manikanta**
+
+GitHub: [@Manikanta6205](https://github.com/Manikanta6205)
+
+Project: [DharmaSetu](https://github.com/Manikanta6205/Dharmasetu)
+
+---
+
+<p align="center">
+  **DharmaSetu – Making Legal Knowledge Accessible to Everyone. ⚖️**
+</p>
